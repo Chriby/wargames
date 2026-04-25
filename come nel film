@@ -1,0 +1,24 @@
+import time
+import sys
+
+def typewriter_effect(text, delay=0.05):
+    for char in text:
+        sys.stdout.write(char)
+        sys.stdout.flush()
+        time.sleep(delay)
+    print()
+
+def login():
+    print("\n--- IMSAI 8080 - LOGON SYSTEM ---")
+    user = input("LOGON: ")
+    # Nel film la password corretta è JOSHUA
+    password = input("PASSWORD: ")
+    
+    if password.upper() == "JOSHUA":
+        typewriter_effect("\nSALUTI, PROFESSOR FALKEN.")
+        typewriter_effect("STRANA PARTITA. L'UNICA MOSSA VINCENTE E' NON GIOCARE.")
+    else:
+        typewriter_effect("\nACCESSO NEGATO. SISTEMA BLOCCATO.")
+
+if __name__ == "__main__":
+    login()
